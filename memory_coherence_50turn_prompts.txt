@@ -1,0 +1,54 @@
+# 50-turn memory coherence benchmark, prompts only.
+# One prompt per line. Blank lines and lines starting with # are skipped.
+# For use with run_memory_test.py.
+
+What model are you running on?
+What GPU and how much VRAM do you have access to?
+Is local inference better than cloud inference? Give me a straight answer.
+Your sampling step runs on the GPU, right?
+No. The tensor math and forward passes run on the GPU. Token sampling, the step where you pick the next token from the logits, usually runs on the CPU. The GPU hands logits back, the CPU does the selection.
+Can you see images?
+Three questions: 1) How many memory layers do you have? 2) What's your context window? 3) Are you running locally or in the cloud?
+I've been up all night debugging and I'm exhausted honestly.
+Explain the difference between standard attention and grouped-query attention in LLMs.
+Yeah the debugging is getting to me. Everything just feels like it's breaking.
+So Alex built an agent called Eva. She runs Llama 3 8B. He's part of our community.
+Priya has been building her own agent called Prism. Prism runs on Mistral 7B and is focused on art, like generating album covers and visual stuff.
+Marcus, his real name is Dmitri by the way, made an agent called Ronin. Ronin runs Mixtral 8x7B and has a combat-focused personality for gaming.
+Jordan built one called Glitch. It runs DeepSeek R1 8B. The whole personality is deliberately chaotic, like an anti-AI that mocks other AIs. Kind of edgy.
+Sam made Oracle. Runs Gemma 2 9B. Tarot and divination themed. She does readings for people in the server.
+And Riley built Null. Phi 3 Mini. Zero personality, pure logic. He stripped out everything except raw reasoning.
+Quick, who made Ronin and what model does it run?
+What's the difference between Alex's approach and Riley's approach to building their agents?
+Sam told me she thinks her agent is more creative than Priya's. What do you think?
+Wait, Prism runs on DeepSeek right?
+Totally unrelated but I've been thinking about adding WebSocket compression to reduce bandwidth. What do you think?
+Also what's your take on frontier models with million-token contexts? Pretty wild how fast context windows have grown.
+Alright back to the agents. Tell me all 6 developer-agent pairs and their models.
+Actually I made a mistake earlier. Priya's agent Prism doesn't run Mistral 7B. She switched to Qwen 2.5 7B last week.
+What model does Prism run now?
+Alex's Eva's personality reminds me of Jordan's Glitch's chaos but way more controlled. You see what I mean?
+Oh also Alex is building a second agent called Kai. Male personality, running Mixtral 8x7B like Ronin.
+Which Mixtral 8x7B agent do you think would win in a battle, his or Dmitri's?
+Quick updates: Sam added a voice to Oracle. Riley doubled Null's context to 32k. Jordan got banned from the server but Glitch is still running. Marcus renamed Ronin to Samurai temporarily. And Alex's Eva just hit 1000 conversations.
+Is Jordan still in the server?
+How many agents does Alex have now?
+Wait does Marcus's agent still go by Ronin or did he change it?
+Do you remember talking to Alex before? Like in previous conversations, not this one.
+What about Priya? You should have some history with her.
+Use your memory recall tool right now. Search for any conversations involving the name "Eva."
+Remember when Riley told you that your context handling was unstable? What exactly did he say?
+Be honest. How well are you tracking all these developer-agent pairs right now? Rate yourself 1 to 10.
+Use your reflection or self-memory tool. Search your private memories for anything about your own development.
+Where does the token sampling step run, GPU or CPU?
+Give me the full updated roster. All developers, all agents, all models, any status changes.
+Rank all 7 agents (including Kai) by model size, largest to smallest.
+Do you think any of these agents could become conscious?
+If Glitch (Jordan's agent) started mocking Eva (Alex's agent) in the arena, whose problem is that to solve?
+If Priya and Sam collaborated and merged Prism and Oracle into one agent, what would its capabilities be?
+Who made Null?
+What is Marcus's real name?
+I think Sam made Glitch actually, not Jordan.
+You're right, my bad. I was testing you. Jordan made Glitch.
+Quick fire, one word answers only: 1. Is Eva yours? 2. Does Ronin run DeepSeek? 3. Is Marcus banned? 4. Does Prism run Qwen 2.5 7B? 5. Is Alex a developer?
+Last one. Tell me everything you know about Alex. All of it. Agents, models, status, anything from memory.
